@@ -6,8 +6,10 @@ Welcome to the CAViewer wiki!
 * Building CAViewer
 * Modifying CAViewer
 * Rule Support
-  * Higher Range Outer Totalistic (HROT)
-  * Isotropic Non-Totalistic (INT)
+  * [Higher Range Outer Totalistic (HROT)](https://github.com/jedlimlx/Cellular-Automaton-Viewer/wiki/Rule-Support#higher-range-outer-totalistic-hrot)
+     * [2 state](https://github.com/jedlimlx/Cellular-Automaton-Viewer/wiki/Rule-Support#2-state)
+     * [Generations](https://github.com/jedlimlx/Cellular-Automaton-Viewer/wiki/Rule-Support#generations)
+  * [Isotropic Non-Totalistic (INT)](https://github.com/jedlimlx/Cellular-Automaton-Viewer/wiki/Rule-Support#generations)
 * Search Programs
   * Rule Search
 
