@@ -54,6 +54,27 @@ Now what if I had this weighted neighbourhood and the same configuration:
 0,0,-1,0,0
 ```
 
+For multi-state rules such as generations, state weights can also be used. <br>
+The cell will be added to the neighbourhood sum with a value of `neighbourhood weight * state weight`. <br>
+
+Alive cells in 2-state rules have a state weight of 1 and dead cells have a state weight of 0. <br>
+
+#### Rule Format
+Weights should be expressed in this format in RLE files as comments (ensure the use of #R)
+```
+#R 1 2 3 2 1
+#R 2 4 6 4 2
+#R 3 6 9 6 3
+#R 2 4 6 4 2
+#R 1 2 3 2 1
+```
+
+State weights are placed below neighbourhood weights and are written as follows. <br>
+The first number represents the state weight of the 0th state and so on.
+```
+#R 0 1 0 0 2 -1 0 0
+```
+
 Then the cell would have a neighbourhood sum of `6 * 1 + 1 * -1 = 5`.
 
 ### 2 state
@@ -77,6 +98,8 @@ R\<range\>,C2,S\<survival\>,B\<birth\>,N@\<CoordCA\>
 Generations rules are a multistate generalization of 2 state rules in which live cells can exist in different states, and cells that would die in a 2-state cellular automaton instead advance to the next state.
 
 The name "Generations" is due to the conceptualisation of this process as cells "getting older" before eventually dying.
+
+State weights can also be used with generations rules. By default, all states have a state weight of 0 except the alive state.
 
 * A dead cell
    * Will become alive if it has X neighbours and X is in birth.
