@@ -2,6 +2,7 @@
 
 HROT rules are outer totalistic rules that make use of neighbourhoods with range larger than 1. <br>
 CAViewer supports arbitrary neighbourhoods via the [CoordCA format](https://github.com/saka29/CoordCA#rule-format) (Specify with N@). <br>
+CAViewer also supports arbitary weighted neighbourhoods & state weights via the [LifeViewer format](https://conwaylife.com/forums/viewtopic.php?f=3&t=1622&start=1677) <br>
 In addition, weighted rules up to range 2 can be specified in the neighbourhood selector in the HROT rule dialog. <br>
 
 ####  Supported / Planned Named HROT Neighbourhoods
