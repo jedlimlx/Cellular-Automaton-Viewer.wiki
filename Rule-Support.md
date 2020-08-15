@@ -2,7 +2,7 @@
 
 HROT rules are outer totalistic rules that make use of neighbourhoods with range larger than 1. <br>
 CAViewer supports arbitrary neighbourhoods via the [CoordCA format](https://github.com/saka29/CoordCA#rule-format) (Specify with N@). <br>
-CAViewer also supports arbitary weighted neighbourhoods & state weights via the [LifeViewer format](https://conwaylife.com/forums/viewtopic.php?f=3&t=1622&start=1677) <br>
+CAViewer also supports arbitary weighted neighbourhoods & state weights via the [LifeViewer format](https://conwaylife.com/forums/viewtopic.php?f=3&t=1622&start=1677) (Specify with NW).<br>
 In addition, weighted rules up to range 2 can be specified in the neighbourhood selector in the HROT rule dialog. <br>
 
 ####  Supported / Planned Named HROT Neighbourhoods
@@ -78,6 +78,8 @@ The first number represents the state weight of the 0th state and so on.
 
 Then the cell would have a neighbourhood sum of `6 * 1 + 1 * -1 = 5`.
 
+Alternatively, express weighted rules with `NW` and the [LifeViewer format](https://conwaylife.com/forums/viewtopic.php?f=3&t=1622&start=1677).
+
 ### 2 state
 Cells have 2 states, dead and alive. <br>
 Cells are born (turn from dead to alive) if they have X neighbours and X is in birth. <br>
@@ -93,7 +95,8 @@ The code that simulates HROT rules can be found [here](https://github.com/jedlim
 
 #### Rulestring format:
 R\<range\>,C2,S\<survival\>,B\<birth\>,N\<neighbourhood\> <br>
-R\<range\>,C2,S\<survival\>,B\<birth\>,N@\<CoordCA\>
+R\<range\>,C2,S\<survival\>,B\<birth\>,N@\<CoordCA\> <br>
+R\<range\>,C2,S\<survival\>,B\<birth\>,NW\<LifeViewer\> <br>
 
 ### Generations
 Generations rules are a multistate generalization of 2 state rules in which live cells can exist in different states, and cells that would die in a 2-state cellular automaton instead advance to the next state.
@@ -110,9 +113,13 @@ State weights can also be used with generations rules. By default, all states ha
    * If not, it advances to state 2 in the next generation of the pattern.
 * A cell in state m ≥ 2 will advance to state ((m + 1) mod n) in the next generation of the pattern.
 
+The code that simulates HROT Generations rules can be found [here](https://github.com/jedlimlx/Cellular-Automaton-Viewer/blob/master/src/main/java/sample/model/rules/HROTGenerations.java).
+
 #### Rulestring format:
 R\<range\>,C\<states\>,S\<survival\>,B\<birth\>,N\<neighbourhood\> <br>
-R\<range\>,C\<states\>,S\<survival\>,B\<birth\>,N@\<CoordCA\>
+R\<range\>,C\<states\>,S\<survival\>,B\<birth\>,N@\<CoordCA\> <br>
+R\<range\>,C\<states\>,S\<survival\>,B\<birth\>,NW\<Neighbourhood Weights\> <br>
+R\<range\>,C\<states\>,S\<survival\>,B\<birth\>,NW\<Neighbourhood Weights\>,\<State Weights\> <br>
 
 ## Isotropic Non-Totalistic (INT)
 Support for INT rules is planned.
