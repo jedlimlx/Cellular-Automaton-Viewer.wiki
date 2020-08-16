@@ -25,7 +25,7 @@ In addition, weighted rules up to range 2 can be specified in the neighbourhood 
 - [x] Cross (+)
 - [x] Hash (#)
 - [x] CoordCA Format (Custom Neighbourhoods @)
-- [ ] LifeViewer Format (Weighted Neighbourhoods W)
+- [x] LifeViewer Format (Weighted Neighbourhoods W)
 - [ ] LifeViewer Format (State Weights W)
 
 Use N@ with no extra hex digits if you specify the neighbourhood / state weights in the neighbourhood / state weights selector.
@@ -114,14 +114,6 @@ The code that simulates HROT rules can be found [here](https://github.com/jedlim
 R\<range\>,C2,S\<survival\>,B\<birth\>,N\<neighbourhood\> <br>
 R\<range\>,C2,S\<survival\>,B\<birth\>,N@\<CoordCA\> <br>
 R\<range\>,C2,S\<survival\>,B\<birth\>,NW\<LifeViewer\> <br>
-
-#### Sample Rules
-
-| Name | Character | Rulestring | Description | 
-| ------------- | ------------- | ------------- | ------------- |
-| [DuopletLife](https://github.com/jedlimlx/Cellular-Automaton-Viewer/blob/master/rules/HROT/R2,C2,S2-3,B4,7-8,NW0010001210120210121000100/DESCRIPTION.md) | Chaotic | R2,C2,S2-3,B4,7-8,NW0010001210120210121000100 | A weird rule with an overabundance of P2 duoplets. Has some oscillators as well as a 2c/8d, 4c/16d, c/13o spaceships and a 5c/10d duoplet puffer. Can someone corderise the puffer? |
-| [?](https://github.com/jedlimlx/Cellular-Automaton-Viewer/blob/master/rules/HROT/R2,C2,S4,6-7,22-24,B6-7,13-14,18-19,22,NM/DESCRIPTION.md) | Chaotic | R2,C2,S4,6-7,22-24,B6-7,13-14,18-19,22,NM  | An active rule that has a common P38 oscillator and a glide-symmetric 4c/16o. It also has a sparky 4c/27d which has yet to be turned into a rake / puffer. The P38 oscillator can also hassle still lives and form non-trivial oscillators such as the P152. |
-| [?](https://github.com/jedlimlx/Cellular-Automaton-Viewer/blob/master/rules/HROT/R3,C2,S6-9,B7-10,NB/DESCRIPTION.md) | Chaotic | R3,C2,S6-9,B7-10,NB  | An active checkerboard rule with 2 common photons and common P4 oscillators. Has P1 & P2 photons as well as a 2c/10o spaceship. |
 
 ## Generations
 Generations rules are a multistate generalization of 2 state rules in which live cells can exist in different states, and cells that would die in a 2-state cellular automaton instead advance to the next state.
